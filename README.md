@@ -3,8 +3,11 @@ Console based multi-question rock music quiz
 
 ## Features:
 Console based quiz
+
 Choose number of questions
+
 Save scores
+
 Console based menu
 
 
