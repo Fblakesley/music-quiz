@@ -1,0 +1,167 @@
+[
+  {
+    "id": 1,
+    "question": "Which band released 'Smells Like Teen Spirit' in 1991?",
+    "options": {
+      "A": "Pearl Jam",
+      "B": "Nirvana",
+      "C": "Soundgarden",
+      "D": "Alice in Chains"
+    },
+    "answer": "B"
+  },
+  {
+    "id": 2,
+    "question": "What is the name of Radiohead's landmark 1997 album?",
+    "options": {
+      "A": "The Bends",
+      "B": "Amnesiac",
+      "C": "OK Computer",
+      "D": "Pablo Honey"
+    },
+    "answer": "C"
+  },
+  {
+    "id": 3,
+    "question": "Which band featured vocalist Layne Staley?",
+    "options": {
+      "A": "Stone Temple Pilots",
+      "B": "Alice in Chains",
+      "C": "Mudhoney",
+      "D": "Screaming Trees"
+    },
+    "answer": "B"
+  },
+  {
+    "id": 4,
+    "question": "Foo Fighters was founded by which former Nirvana member?",
+    "options": {
+      "A": "Krist Novoselic",
+      "B": "Pat Smear",
+      "C": "Dave Grohl",
+      "D": "Chad Channing"
+    },
+    "answer": "C"
+  },
+  {
+    "id": 5,
+    "question": "Which Smashing Pumpkins album contained the hit 'Bullet with Butterfly Wings'?",
+    "options": {
+      "A": "Siamese Dream",
+      "B": "Gish",
+      "C": "Adore",
+      "D": "Mellon Collie and the Infinite Sadness"
+    },
+    "answer": "D"
+  },
+  {
+    "id": 6,
+    "question": "Beck's breakthrough 1994 single 'Loser' appeared on which album?",
+    "options": {
+      "A": "Odelay",
+      "B": "Mellow Gold",
+      "C": "Mutations",
+      "D": "Midnite Vultures"
+    },
+    "answer": "B"
+  },
+  {
+    "id": 7,
+    "question": "Which band released the album 'Siamese Dream' in 1993?",
+    "options": {
+      "A": "Hole",
+      "B": "Dinosaur Jr",
+      "C": "Smashing Pumpkins",
+      "D": "Pixies"
+    },
+    "answer": "C"
+  },
+  {
+    "id": 8,
+    "question": "Soundgarden's 'Black Hole Sun' appeared on which album?",
+    "options": {
+      "A": "Badmotorfinger",
+      "B": "Louder Than Love",
+      "C": "Down on the Upside",
+      "D": "Superunknown"
+    },
+    "answer": "D"
+  },
+  {
+    "id": 9,
+    "question": "Which label released Nirvana's 'Nevermind' in 1991?",
+    "options": {
+      "A": "Sub Pop",
+      "B": "DGC Records",
+      "C": "Interscope",
+      "D": "Epitaph"
+    },
+    "answer": "B"
+  },
+  {
+    "id": 10,
+    "question": "Which band's debut album was 'Ten', released in 1991?",
+    "options": {
+      "A": "Soundgarden",
+      "B": "Mudhoney",
+      "C": "Pearl Jam",
+      "D": "Temple of the Dog"
+    },
+    "answer": "C"
+  },
+  {
+    "id": 11,
+    "question": "What city is most associated with the grunge movement of the early 90s?",
+    "options": {
+      "A": "Portland",
+      "B": "San Francisco",
+      "C": "Seattle",
+      "D": "Los Angeles"
+    },
+    "answer": "C"
+  },
+  {
+    "id": 12,
+    "question": "Which band released 'Creep' as a debut single in 1992?",
+    "options": {
+      "A": "Pulp",
+      "B": "Radiohead",
+      "C": "Suede",
+      "D": "Blur"
+    },
+    "answer": "B"
+  },
+  {
+    "id": 13,
+    "question": "Garbage's self-titled debut album was released in which year?",
+    "options": {
+      "A": "1993",
+      "B": "1994",
+      "C": "1995",
+      "D": "1996"
+    },
+    "answer": "C"
+  },
+  {
+    "id": 14,
+    "question": "Who sang 'Celebrity Skin'?",
+    "options": {
+      "A": "L7",
+      "B": "Veruca Salt",
+      "C": "Hole",
+      "D": "Babes in Toyland"
+    },
+    "answer": "C"
+  },
+  {
+    "id": 15,
+    "question": "The Pixies' 'Where Is My Mind?' appeared on which album?",
+    "options": {
+      "A": "Doolittle",
+      "B": "Surfer Rosa",
+      "C": "Bossanova",
+      "D": "Trompe le Monde"
+    },
+    "answer": "B"
+  }
+]
